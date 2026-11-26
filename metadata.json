@@ -1,0 +1,6 @@
+{
+  "name": "ZEAUA Quantum Genesis Chamber",
+  "description": "Autonomous Quantum-Inspired Intelligence Engine and Three.js Archon Spawning Environment for ZEAUA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
